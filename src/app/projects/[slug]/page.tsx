@@ -10,6 +10,7 @@ import { siteConfig } from "@/data/siteConfig";
 import { normalizeTech, pad2, statusLabel } from "@/lib/insights";
 import { Panel, riseDelay } from "@/components/ui/Panel";
 import { StatusBadge } from "@/components/ui/StatusBadge";
+import { PetalsVisits } from "@/components/ui/PetalsVisits";
 import { TableOfContents } from "@/components/ui/TableOfContents";
 import { buttonClass } from "@/components/ui/button";
 
@@ -120,9 +121,12 @@ export default async function CaseStudyPage({
               </span>
               <StatusBadge project={project} />
             </div>
-            <h1 className="heading text-[1.75rem] leading-tight text-ink sm:text-[2rem]">
-              {project.title}
-            </h1>
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+              <h1 className="heading text-[1.75rem] leading-tight text-ink sm:text-[2rem]">
+                {project.title}
+              </h1>
+              {project.slug === "petals-please" && <PetalsVisits />}
+            </div>
             <p className="max-w-3xl leading-relaxed text-ink-2">{project.description}</p>
           </div>
 

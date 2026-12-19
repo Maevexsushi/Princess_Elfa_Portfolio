@@ -9,6 +9,7 @@ import type { Project } from "@/lib/types";
 import { normalizeTech } from "@/lib/insights";
 import { cn } from "@/lib/cn";
 import { StatusBadge } from "@/components/ui/StatusBadge";
+import { PetalsVisits } from "@/components/ui/PetalsVisits";
 import { SkillIcon, techIconKey } from "@/components/ui/SkillIcon";
 
 type StatusFilter = "all" | "in-progress" | "completed";
@@ -166,9 +167,12 @@ function ProjectCard({ project: p }: { project: Project }) {
 
         <p className="line-clamp-3 text-[13px] leading-relaxed text-ink-2">{p.description}</p>
 
+        {p.slug === "petals-please" && <PetalsVisits compact />}
         {p.impact && (
           <p className="flex items-start gap-2 text-[13px] font-medium text-ink">
-            <TrendingUp className="mt-0.5 h-3.5 w-3.5 shrink-0 text-ink-3" strokeWidth={2} aria-hidden />
+            {p.slug !== "petals-please" && (
+              <TrendingUp className="mt-0.5 h-3.5 w-3.5 shrink-0 text-ink-3" strokeWidth={2} aria-hidden />
+            )}
             {p.impact}
           </p>
         )}
