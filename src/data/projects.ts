@@ -204,6 +204,54 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "petals-please",
+    title: "Petals Please!",
+    tagline: "Roblox flower shop game · Co-developer",
+    description:
+      "Players run a flower shop in the Philippines, shop for supplies at Dangwa and arrange bouquets to fit each customer’s budget. As a co-developer, I playtest features, suggest gameplay ideas, fix bugs and glitches, and refine in-game visuals.",
+    image: "/images/projects/petals-please.png",
+    featured: true,
+    status: "in-progress",
+    technologies: ["Roblox Studio", "Luau"],
+    impact: "Playtesting, bug fixes and flower design",
+    liveUrl: "https://www.roblox.com/games/85324909786935/Petals-Please",
+    screenshots: [
+      {
+        src: "/images/projects/petals-please.png",
+        alt: "Petals Please! storefront with pink striped awnings and flower displays at dusk",
+      },
+    ],
+    caseStudy: {
+      overview:
+        "Some customers request a specific bouquet. Others say “ikaw na bahala” and let the player decide. I test how the game feels to play and work on details like the shape and color of the pink peonies players can use in their arrangements.",
+      businessProblem:
+        "A flower can look convincing up close and lose its shape among the other blooms in the shop. Gameplay glitches can be just as easy to miss when testing a feature in isolation.",
+      userRequirements: [
+        "Make different flowers easy to recognize at the distance players see them in the shop.",
+        "Keep the flowers visually distinct when several stems sit together in a bouquet.",
+        "Make everyday interactions work consistently as the game changes.",
+      ],
+      technicalChallenges: [
+        "Reproducing intermittent glitches so I can identify what triggers them.",
+        "Balancing petal spacing, shape and color so the layers of a peony remain visible from different angles.",
+      ],
+      developmentProcess: [
+        "Play through a feature, note where something feels confusing and suggest improvements to the team.",
+        "Repeat the steps that triggered a bug, fix it and replay the same sequence to check the change.",
+        "Compare flower variants side by side in the shop, then adjust their shapes and colors in context.",
+      ],
+      results: [
+        { value: "3", label: "Peony designs compared in the shop" },
+        { value: "264K+", label: "Roblox visits at the time of writing" },
+        { value: "Early access", label: "Available to play on Roblox" },
+      ],
+      lessonsLearned: [
+        "A short sequence of repeatable steps makes a bug easier to fix and easier to check again.",
+        "Comparing flowers side by side in the shop makes it easier to judge how much space to leave between petals.",
+      ],
+    },
+  },
+  {
     slug: "personal-portfolio",
     title: "Personal Portfolio Website",
     tagline: "Dashboard-style portfolio in Next.js 16",
