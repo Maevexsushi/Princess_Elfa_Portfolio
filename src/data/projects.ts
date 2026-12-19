@@ -208,12 +208,12 @@ export const projects: Project[] = [
     title: "Petals Please!",
     tagline: "Roblox flower shop game · Co-developer",
     description:
-      "Players run a flower shop in the Philippines, shop for supplies at Dangwa and arrange bouquets to fit each customer’s budget. As a co-developer, I playtest features, suggest gameplay ideas, fix bugs and glitches, and refine in-game visuals.",
+      "I co-develop Petals Please!, a Roblox game where players run a flower shop in the Philippines. I suggest gameplay ideas, playtest features, fix bugs and glitches, and improve the look of in-game assets.",
     image: "/images/projects/petals-please.png",
     featured: true,
     status: "in-progress",
     technologies: ["Roblox Studio", "Luau"],
-    impact: "Playtesting, bug fixes and flower design",
+    impact: "Gameplay ideas, playtesting, bug fixes and visual improvements",
     liveUrl: "https://www.roblox.com/games/85324909786935/Petals-Please",
     screenshots: [
       {
@@ -223,31 +223,35 @@ export const projects: Project[] = [
     ],
     caseStudy: {
       overview:
-        "Some customers request a specific bouquet. Others say “ikaw na bahala” and let the player decide. I test how the game feels to play and work on details like the shape and color of the pink peonies players can use in their arrangements.",
+        "In Petals Please!, a customer might ask for a specific bouquet or say “ikaw na bahala” and leave the design to the player. Both orders have a budget. As a co-developer, I look at how those choices feel to play, bring ideas to the team, and work on the gameplay and visual issues I find during testing.",
       businessProblem:
-        "A flower can look convincing up close and lose its shape among the other blooms in the shop. Gameplay glitches can be just as easy to miss when testing a feature in isolation.",
+        "When a player gets stuck on an order, the cause isn’t always obvious. The game might have missed an action, the next step might be unclear, or two items might look too similar. Each calls for a different response, from a bug fix to a gameplay suggestion or a change to an asset.",
       userRequirements: [
-        "Make different flowers easy to recognize at the distance players see them in the shop.",
-        "Keep the flowers visually distinct when several stems sit together in a bouquet.",
-        "Make everyday interactions work consistently as the game changes.",
+        "Understand what the customer wants and how much they can spend.",
+        "Tell flowers and wrapping options apart while building a bouquet.",
+        "See whether an action worked and what to do next.",
+        "Complete orders consistently, even when taking a different approach.",
       ],
       technicalChallenges: [
-        "Reproducing intermittent glitches so I can identify what triggers them.",
-        "Balancing petal spacing, shape and color so the layers of a peony remain visible from different angles.",
+        "Finding the sequence of actions that makes an intermittent glitch happen again.",
+        "Separating a gameplay bug from a feature that works as intended but leaves the player unsure of the next step.",
+        "Keeping the shape and color of each item recognizable when several assets appear together in the shop.",
       ],
       developmentProcess: [
-        "Play through a feature, note where something feels confusing and suggest improvements to the team.",
-        "Repeat the steps that triggered a bug, fix it and replay the same sequence to check the change.",
-        "Compare flower variants side by side in the shop, then adjust their shapes and colors in context.",
+        "I play through customer orders and look for moments where I have to guess what the game expects.",
+        "I share gameplay ideas with the team, explaining where I got stuck and how a change could help the player.",
+        "When I find a bug or glitch, I repeat the steps that triggered it, fix the issue, then replay the sequence to check the result.",
+        "I refine in-game models and compare them in Roblox Studio. For example, I adjust petal spacing and color, then check how the flowers look together in a bouquet.",
       ],
       results: [
-        { value: "3", label: "Peony designs compared in the shop" },
-        { value: "264K+", label: "Roblox visits at the time of writing" },
-        { value: "Early access", label: "Available to play on Roblox" },
+        { value: "Co-Developer", label: "Gameplay ideas and feature improvements" },
+        { value: "Quality Assurance", label: "Playtesting, debugging and glitch fixes" },
+        { value: "Visual Enhancement", label: "Refining in-game models and other visual elements" },
       ],
       lessonsLearned: [
-        "A short sequence of repeatable steps makes a bug easier to fix and easier to check again.",
-        "Comparing flowers side by side in the shop makes it easier to judge how much space to leave between petals.",
+        "A gameplay suggestion is easier to explain when I can show the team the exact moment a player might hesitate.",
+        "Keeping track of the steps that exposed a glitch gives me a way to test the fix.",
+        "A flower’s shape can look clear on its own and disappear in a full bouquet. I check visual changes from the player’s point of view.",
       ],
     },
   },
